@@ -1,35 +1,35 @@
 {
-  "totalConcursos": 249,
-  "totalVagas": 26610,
+  "totalConcursos": 254,
+  "totalVagas": 27310,
   "totaisAreas": {
-    "Educação": 99,
-    "Tecnologia da Informação": 55,
-    "Dentista / Odontologia": 52,
+    "Educação": 101,
+    "Tecnologia da Informação": 57,
+    "Dentista / Odontologia": 53,
     "Geral / Outras Áreas": 41,
     "Tecnologia e Informática": 2
   },
   "bancasCount": {
-    "FGV": 40,
-    "Cebraspe": 26,
+    "FGV": 41,
+    "Cebraspe": 27,
     "Planejar Consultoria": 24,
     "IDIB": 24,
-    "IBFC": 28,
-    "FCC": 37,
-    "Instituto AOCP": 30,
+    "IBFC": 29,
+    "FCC": 38,
+    "Instituto AOCP": 31,
     "MS Concursos": 20,
     "A definir": 20
   },
   "instsCount": {
-    "TJ-BA": 24,
+    "TJ-BA": 25,
     "UFBA": 15,
-    "Gov Bahia (SEC)": 66,
-    "Prefeitura de Salvador": 31,
+    "Gov Bahia (SEC)": 67,
+    "Prefeitura de Salvador": 32,
     "IFBA": 14,
-    "Gov Bahia (SESAB)": 24,
-    "Pref Feira de Santana": 25,
+    "Gov Bahia (SESAB)": 25,
+    "Pref Feira de Santana": 26,
     "Pref Camaçari": 16,
     "Pref Vitória da Conquista": 18,
     "Pref Barreiras": 16
   },
-  "ultimaAtualizacao": "2026-12-31T23:47:07.483Z"
+  "ultimaAtualizacao": "2027-01-01T07:23:28.059Z"
 }
